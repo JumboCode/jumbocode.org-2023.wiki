@@ -1,0 +1,34 @@
+- [ ] General shell
+  - [ ] Nav
+  - [ ] “Let's work together” CTA
+  - [ ] Footer
+- [ ] Main pages
+  - [ ] Home page
+    - [ ] Cool background animation
+    - [ ] Mission statement
+    - [ ] Abbreviated projects gallery
+  - [ ] About page
+    - [ ] Header / hero
+    - [ ] Client logo showcase
+    - [ ] Value statements
+    - [ ] Board profiles
+    - [ ] Social links
+  - [ ] Portfolio / Work page
+    - [ ] Gallery of projects
+  - [ ] Case study pages
+    - [ ] Building blocks
+      - [ ] Header block
+      - [ ] Text block
+      - [ ] Image block
+      - [ ] Image carousel block
+    - [ ] Team section
+  - [ ] Apply page
+    - [ ] Header / hero
+    - [ ] Roles list
+    - [ ] Application process walkthrough
+    - [ ] FAQ
+  - [ ] Individual role pages
+- [ ] General features
+  - [ ] E-list signup
+  - [ ] Client inquiry form
+  - [ ] Support for proper meta/social images
