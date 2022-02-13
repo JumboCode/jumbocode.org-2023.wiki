@@ -28,6 +28,10 @@
     - [ ] Application process walkthrough
     - [ ] FAQ
   - [ ] Individual role pages
+- [ ] Content model
+  - [ ] Set up contentful account
+  - [ ] build out models
+  - [ ] create utilities for fetching content from Contentful
 - [ ] General features
   - [ ] E-list signup
   - [ ] Client inquiry form
