@@ -1,5 +1,6 @@
 - [ ] General shell
-  - [ ] Nav
+  - [x] Nav
+    - [ ] Mobile nav
   - [ ] “Let's work together” CTA
   - [ ] Footer
 - [ ] Main pages
