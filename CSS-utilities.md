@@ -78,16 +78,3 @@ To create styles that only apply at certain window sizes, use the `utils.media-*
 ```
 
 Check out `utils/_media.scss` for the full set of available breakpoints and mixins. Using these utilities ensures that all site content changes layout at consistent breakpoints.
-
-
-## Fonts
-The font family declarations defined in `utils/_fonts.scss` are accessible under the `utils.font-*` prefix.
-
-Example:
-```scss
-.element {
-  @include utils.font-inter;
-}
-```
-
-In most cases, you'll want to use the text styles in `utils/_typography.scss` instead of using these directly.
