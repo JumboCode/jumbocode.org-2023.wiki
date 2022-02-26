@@ -55,7 +55,7 @@ Often, you may want to use a `vw` unit to make element sizes grow with the windo
 
 ### “Full bleed” layouts
 By default, all content is kept within healthy margins from the edge of the page. If you need an element to expand outside these margins (for example, to create a section with a different background color that expands all the way to the edges), you can use the `full-bleed` mixin as follows:
-```
+```scss
 section.base {
   @include utils.layout-full-bleed;
   background-color: $some-crazy-color;
